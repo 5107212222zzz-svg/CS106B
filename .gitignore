@@ -1,0 +1,6 @@
+# Publish source files from this repository root.
+*
+!.gitignore
+!README.md
+!*.cpp
+!*.h
